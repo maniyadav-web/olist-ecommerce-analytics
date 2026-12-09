@@ -32,7 +32,6 @@ olist-ecommerce-analytics/
 │   ├── raw/
 │   └── processed/
 ├── database/
-│   └── olist_analytics.db
 ├── notebooks/
 │   ├── 01_data_understanding.ipynb
 │   ├── 02_data_cleaning.ipynb
