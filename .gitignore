@@ -1,0 +1,17 @@
+# macOS files
+.DS_Store
+Icon
+
+# Jupyter Notebook temporary files
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# SQLite database
+database/*.db
